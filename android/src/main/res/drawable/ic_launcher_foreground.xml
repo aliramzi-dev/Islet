@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Islet mark: brand dot + capsule, centred in the 66dp safe zone. Generated from brand/make_brand.py geometry. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M25,54a8.7,8.7 0 1,0 17.4,0a8.7,8.7 0 1,0 -17.4,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="sweep" android:centerX="33.7" android:centerY="54">
+                <item android:offset="0" android:color="#FF0A84FF"/>
+                <item android:offset="0.1667" android:color="#FFBF5AF2"/>
+                <item android:offset="0.3333" android:color="#FFFF453A"/>
+                <item android:offset="0.5" android:color="#FFFF9F0A"/>
+                <item android:offset="0.6667" android:color="#FFFFD60A"/>
+                <item android:offset="0.8333" android:color="#FF30D158"/>
+                <item android:offset="1" android:color="#FF0A84FF"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFF5F5F7" android:pathData="M56.03,45.3H74.3A8.7,8.7 0 0,1 74.3,62.7H56.03A8.7,8.7 0 0,1 56.03,45.3z"/>
+</vector>

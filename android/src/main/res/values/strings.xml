@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Islet</string>
+
+    <!-- Sections -->
+    <string name="notes">Notes</string>
+    <string name="tasks">Tasks</string>
+    <string name="calendar">Calendar</string>
+    <string name="reminders">Reminders</string>
+    <string name="timer">Timer</string>
+    <string name="search">Search</string>
+    <string name="widgets">Widgets</string>
+    <string name="settings">Settings</string>
+    <string name="days">Days</string>
+
+    <!-- Common actions -->
+    <string name="add">Add</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="set">Set</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="today">Today</string>
+    <string name="loading">Loading…</string>
+    <string name="untitled">Untitled</string>
+
+    <!-- Notes + ink -->
+    <string name="new_note">New note</string>
+    <string name="quick_capture">Quick capture</string>
+    <string name="capture_short">Capture</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="filter_notes">Filter notes</string>
+    <string name="empty_notes">No notes yet</string>
+    <string name="empty_notes_hint">Tap + or grab your S Pen.</string>
+    <string name="title_hint">Title</string>
+    <string name="text_hint">Type here (optional)</string>
+    <string name="toggle_text">Show or hide typed text</string>
+    <string name="delete_note_q">Delete this note?</string>
+    <string name="pen">Pen</string>
+    <string name="highlighter">Highlighter</string>
+    <string name="eraser">Eraser</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="color_n">Color %1$d</string>
+    <string name="width_n">Stroke width %1$d</string>
+    <plurals name="notes_count">
+        <item quantity="one">%d note</item>
+        <item quantity="other">%d notes</item>
+    </plurals>
+
+    <!-- Tasks -->
+    <string name="new_task">New task</string>
+    <string name="add_task_hint">Add a task</string>
+    <string name="due_date">Due date</string>
+    <string name="clear_due">Clear due date</string>
+    <string name="edit_task">Edit task</string>
+    <string name="toggle_task">Mark done or not done</string>
+    <string name="open">Open</string>
+    <string name="completed">Completed</string>
+    <string name="overdue">Overdue</string>
+    <string name="empty_tasks">Nothing to do</string>
+    <string name="empty_tasks_hint">Add a task above. Give it a due date and it shows up in the calendar.</string>
+    <plurals name="open_tasks">
+        <item quantity="one">%d open</item>
+        <item quantity="other">%d open</item>
+    </plurals>
+
+    <!-- Calendar -->
+    <string name="prev_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="day_text_hint">Notes for this day</string>
+    <string name="agenda">This day</string>
+    <string name="agenda_empty">No tasks or reminders.</string>
+
+    <!-- Reminders -->
+    <string name="reminder">Reminder</string>
+    <string name="add_reminder_hint">Remind me to…</string>
+    <string name="upcoming_label">Upcoming</string>
+    <string name="past_label">Past</string>
+    <string name="time_in_past">Pick a time in the future.</string>
+    <string name="empty_reminders">No reminders</string>
+    <string name="empty_reminders_hint">Set one above. It rings even when the app is closed.</string>
+    <string name="exact_alarm_off">Exact alarms are off, so reminders may arrive late. Tap to allow them.</string>
+    <string name="notifications_off">Notifications are off, so reminders can\'t ring. Tap to allow them.</string>
+    <string name="action_done">Done</string>
+    <string name="action_snooze">Snooze 10 min</string>
+    <string name="channel_alarms">Reminders and timers</string>
+    <plurals name="upcoming">
+        <item quantity="one">%d upcoming</item>
+        <item quantity="other">%d upcoming</item>
+    </plurals>
+
+    <!-- Timer -->
+    <string name="countdown">Countdown</string>
+    <string name="stopwatch">Stopwatch</string>
+    <string name="presets">Presets</string>
+    <string name="custom">Custom</string>
+    <string name="minutes_hint">Minutes</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="timer_done_title">Time\'s up</string>
+    <string name="timer_done_text">Your countdown has finished.</string>
+    <string name="timer_running">Timer running</string>
+    <string name="timer_idle">No timer running</string>
+    <plurals name="minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+
+    <!-- Search -->
+    <string name="search_sub">Notes, tasks, reminders and days</string>
+    <string name="search_hint">Search everything</string>
+    <string name="search_empty">Find anything</string>
+    <string name="search_empty_hint">Start typing to search your notes, tasks, reminders and day notes.</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="nothing_found_hint">Try a different word.</string>
+
+    <!-- Widgets -->
+    <string name="widgets_sub">Put Islet on your home screen</string>
+    <string name="add_to_home">Add to home screen</string>
+    <string name="widgets_manual">You can also long-press an empty spot on your home screen, choose Widgets, find Islet and drag a widget out. Every widget can be resized; it shows more as it grows.</string>
+    <string name="w_islet_name">Islet</string>
+    <string name="w_islet_desc">Your next reminder and timer, tasks, latest note and quick actions in one widget. Resize it; it shows more as it grows.</string>
+    <string name="w_islet_sub">All sections stacked in one widget. Below, every section is also its own widget you can place anywhere.</string>
+    <string name="w_timer_name">Timer</string>
+    <string name="w_timer_desc">Countdown and stopwatch with every button on the home screen: start, pause, reset and presets.</string>
+    <string name="w_cal_name">Month</string>
+    <string name="w_cal_desc">This month\'s dates. Today is marked, days with tasks due are green.</string>
+    <string name="w_todo_name">Tasks</string>
+    <string name="w_todo_desc">Your open tasks. Tick them off right on the home screen.</string>
+    <string name="w_quick_name">Quick actions</string>
+    <string name="w_quick_desc">New note, calendar, new task, quick capture and search in one tap.</string>
+    <string name="w_status_name">Next up</string>
+    <string name="w_status_desc">Your next reminder, plus timer and stopwatch buttons you can use right on the home screen.</string>
+    <string name="w_note_name">Note</string>
+    <string name="w_note_desc">Your latest note. Tap to write in it with your S Pen.</string>
+    <string name="widget_tasks_empty">All done</string>
+    <string name="widget_note_empty">No notes yet</string>
+    <string name="widget_note_hint">Tap to write with your S Pen</string>
+    <string name="next_reminder">Next reminder</string>
+    <string name="no_upcoming">Nothing scheduled</string>
+    <string name="preview_count">3 open</string>
+    <string name="preview_task1">Call the dentist</string>
+    <string name="preview_task2">Buy coffee beans</string>
+    <string name="preview_reminder">Team stand-up</string>
+    <string name="preview_time">09:30</string>
+    <string name="preview_note">Ideas</string>
+    <plurals name="on_home">
+        <item quantity="one">On your home screen</item>
+        <item quantity="other">%d on your home screen</item>
+    </plurals>
+
+    <!-- Settings -->
+    <string name="calendar_system">Calendar system</string>
+    <string name="cal_gregorian">Gregorian</string>
+    <string name="cal_persian">Persian (Solar Hijri)</string>
+    <string name="week_start">First day of week</string>
+    <string name="week_auto">Automatic</string>
+    <string name="monday">Monday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="about">About</string>
+    <string name="about_text">Notes, tasks, calendar, reminders and timers, with S Pen handwriting. Your data stays on this device unless you sign in to sync.</string>
+
+    <!-- Account + sync -->
+    <string name="account">Account</string>
+    <string name="account_intro">Sync notes, tasks, reminders and your calendar through your own Google Drive. Islet keeps its data in a hidden app folder there; nothing goes to our servers. Everything keeps working offline.</string>
+    <string name="server_hint">Server URL (https://…)</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="create_account">Create account</string>
+    <string name="sign_out">Sign out</string>
+    <string name="sign_out_q">Sign out? Your data stays on this device but stops syncing.</string>
+    <string name="sync_now">Sync now</string>
+    <string name="devices">Devices</string>
+    <string name="this_device">This device</string>
+    <string name="last_seen">Last seen %1$s</string>
+    <string name="revoke">Revoke</string>
+    <string name="revoke_q">Sign out %1$s? It will stop syncing until someone signs in on it again.</string>
+    <string name="https_required">Use an https:// address (http is only allowed for localhost).</string>
+    <string name="server_unreachable">Can\'t reach the server. Check the address and your connection.</string>
+    <string name="sync_syncing">Syncing…</string>
+    <string name="sync_offline">Offline — changes saved</string>
+    <string name="sync_auth">Google sign-in expired — sign in again</string>
+    <string name="sync_off">Sign in with Google to sync</string>
+    <string name="sync_never">Not synced yet</string>
+    <string name="sync_just_now">Synced · just now</string>
+    <plurals name="sync_ago">
+        <item quantity="one">Synced · %d min ago</item>
+        <item quantity="other">Synced · %d min ago</item>
+    </plurals>
+
+    <!-- Timer pill + widget panel -->
+    <string name="channel_timer">Running timer</string>
+    <string name="paused">Paused</string>
+    <string name="resume">Resume</string>
+    <string name="overlay_off">Allow "Display over other apps" to see the floating timer pill on top of every app. Tap to allow.</string>
+    <string name="w_pill_name">Timer pill</string>
+    <string name="w_pill_desc">A small floating pill over every app while a timer or stopwatch runs. Drag it anywhere.</string>
+    <string name="widgets_panel_sub">Choose which widgets are shown</string>
+    <string name="add_another">Add another</string>
+    <string name="not_on_home">Not on the home screen yet</string>
+
+    <!-- Google Drive sync -->
+    <string name="sync_unconfigured">Sync not configured</string>
+    <string name="sync_unconfigured_hint">This build has no Google client file, so Islet works offline only.</string>
+    <string name="sync_drive_off">Drive API not enabled</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="signin_waiting">Finish signing in in your browser, then come back to Islet.</string>
+    <string name="signin_timeout">Sign-in timed out. Try again.</string>
+    <string name="signin_cancelled">Sign-in was cancelled.</string>
+    <string name="google_account">Google account</string>
+    <string name="drive_note">Syncing through your Google Drive (hidden app folder)</string>
+    <string name="last_sync">Last sync: %1$s</string>
+    <string name="no_devices_yet">No devices yet. They appear after the first sync.</string>
+    <string name="unknown_device">Unknown device</string>
+
+    <!-- Folder sync (Syncthing or any synced folder) -->
+    <string name="folder_or">Or sync through a folder</string>
+    <string name="folder_hint">Pick a folder that Syncthing (or another sync app) shares between your devices. Pick the same shared folder on every device.</string>
+    <string name="choose_folder">Choose sync folder</string>
+    <string name="change_folder">Change folder</string>
+    <string name="stop_sync">Stop</string>
+    <string name="folder_on">Syncing through a folder</string>
+    <string name="sync_folder_bad">Sync folder not reachable — choose it again</string>
+</resources>

@@ -1,0 +1,6351 @@
+[
+ {
+  "name": "disjoint records",
+  "kind": "mixed",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "A",
+     "text": "x",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n2",
+     "title": "B",
+     "text": "y",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [
+    {
+     "id": "r1",
+     "title": "r",
+     "at": 5,
+     "done": false,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "B",
+       ""
+      ],
+      "at": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "hi",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [],
+     "id": "d1",
+     "strokes": [],
+     "text": "hi",
+     "updated": 10
+    }
+   ],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "x",
+     "title": "A",
+     "updated": 10
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n2",
+     "pinned": false,
+     "strokes": [],
+     "text": "y",
+     "title": "B",
+     "updated": 10
+    }
+   ],
+   "reminders": [
+    {
+     "_m": {
+      "at": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "title": [
+       10,
+       "B",
+       ""
+      ]
+     },
+     "at": 5,
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "id": "r1",
+     "title": "r",
+     "updated": 10
+    }
+   ],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "t",
+     "updated": 10
+    }
+   ]
+  }
+ },
+ {
+  "name": "disjoint records (swapped)",
+  "kind": "mixed",
+  "a": {
+   "notes": [
+    {
+     "id": "n2",
+     "title": "B",
+     "text": "y",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [
+    {
+     "id": "r1",
+     "title": "r",
+     "at": 5,
+     "done": false,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "B",
+       ""
+      ],
+      "at": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "hi",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "A",
+     "text": "x",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [],
+     "id": "d1",
+     "strokes": [],
+     "text": "hi",
+     "updated": 10
+    }
+   ],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "x",
+     "title": "A",
+     "updated": 10
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n2",
+     "pinned": false,
+     "strokes": [],
+     "text": "y",
+     "title": "B",
+     "updated": 10
+    }
+   ],
+   "reminders": [
+    {
+     "_m": {
+      "at": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "title": [
+       10,
+       "B",
+       ""
+      ]
+     },
+     "at": 5,
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "id": "r1",
+     "title": "r",
+     "updated": 10
+    }
+   ],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "t",
+     "updated": 10
+    }
+   ]
+  }
+ },
+ {
+  "name": "same field LWW (task title)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "new",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "B",
+       ""
+      ],
+      "done": [
+       20,
+       "B",
+       ""
+      ],
+      "due": [
+       20,
+       "B",
+       ""
+      ],
+      "deleted": [
+       20,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "B",
+       ""
+      ],
+      "done": [
+       20,
+       "B",
+       ""
+      ],
+      "due": [
+       20,
+       "B",
+       ""
+      ],
+      "title": [
+       20,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "new",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "same field LWW (task title) (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "new",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "B",
+       ""
+      ],
+      "done": [
+       20,
+       "B",
+       ""
+      ],
+      "due": [
+       20,
+       "B",
+       ""
+      ],
+      "deleted": [
+       20,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "B",
+       ""
+      ],
+      "done": [
+       20,
+       "B",
+       ""
+      ],
+      "due": [
+       20,
+       "B",
+       ""
+      ],
+      "title": [
+       20,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "new",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "fields merge independently",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       30,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "a",
+     "done": true,
+     "due": null,
+     "created": 1,
+     "updated": 40,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       40,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       40,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       30,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": true,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 40
+    }
+   ]
+  }
+ },
+ {
+  "name": "fields merge independently (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "a",
+     "done": true,
+     "due": null,
+     "created": 1,
+     "updated": 40,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       40,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       30,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       40,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       30,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": true,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 40
+    }
+   ]
+  }
+ },
+ {
+  "name": "tie on ts broken by dev",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "from A",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "from B",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "B",
+       ""
+      ],
+      "title": [
+       10,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "from B",
+     "updated": 10
+    }
+   ]
+  }
+ },
+ {
+  "name": "tie on ts broken by dev (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "from B",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "B",
+       ""
+      ],
+      "deleted": [
+       10,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "from A",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "B",
+       ""
+      ],
+      "due": [
+       10,
+       "B",
+       ""
+      ],
+      "title": [
+       10,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "from B",
+     "updated": 10
+    }
+   ]
+  }
+ },
+ {
+  "name": "sequential note text edit, no copy",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "v1",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "v2",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "B",
+       "5a6df720540c20d9"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "B",
+       "5a6df720540c20d9"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "v2",
+     "title": "T",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "sequential note text edit, no copy (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "v2",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "B",
+       "5a6df720540c20d9"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "v1",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "B",
+       "5a6df720540c20d9"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "v2",
+     "title": "T",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent note text edit -> conflict copy",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from B",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "from A",
+     "title": "T (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "from B",
+     "title": "T",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent note text edit -> conflict copy (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from B",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "from A",
+     "title": "T (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "from B",
+     "title": "T",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent note title edit -> conflict copy",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "title A",
+     "text": "body",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "title B",
+     "text": "body",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-70fbb7d7d0199aa77476278f",
+     "pinned": false,
+     "strokes": [],
+     "text": "body",
+     "title": "title A (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "body",
+     "title": "title B",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent note title edit -> conflict copy (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "title B",
+     "text": "body",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "title A",
+     "text": "body",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-70fbb7d7d0199aa77476278f",
+     "pinned": false,
+     "strokes": [],
+     "text": "body",
+     "title": "title A (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "body",
+     "title": "title B",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent day text edit -> conflict copy",
+  "kind": "days",
+  "a": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "day A",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "day B",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [],
+     "id": "d1",
+     "strokes": [],
+     "text": "day B",
+     "updated": 30
+    }
+   ],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-52548a8c15bb2d3f4c331c3a",
+     "pinned": false,
+     "strokes": [],
+     "text": "day A",
+     "title": "Day 2026-11-14 (conflict copy)",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "concurrent day text edit -> conflict copy (swapped)",
+  "kind": "days",
+  "a": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "day B",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "day A",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [],
+     "id": "d1",
+     "strokes": [],
+     "text": "day B",
+     "updated": 30
+    }
+   ],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-52548a8c15bb2d3f4c331c3a",
+     "pinned": false,
+     "strokes": [],
+     "text": "day A",
+     "title": "Day 2026-11-14 (conflict copy)",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "loser text empty -> no copy",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "B",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "11f6ad8ec52a2984"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "11f6ad8ec52a2984"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "B",
+     "title": "T",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "stroke add on both sides",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s2",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s3",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "s1",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s2",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s3",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "title": "",
+     "updated": 10
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "stroke add on both sides (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s3",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s2",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "s1",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s2",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s3",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "title": "",
+     "updated": 10
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "erase vs concurrent add",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s2",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s3",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "s1"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [
+      "s1"
+     ],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "s2",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s3",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "title": "",
+     "updated": 10
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "erase vs concurrent add (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s3",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "s1"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      },
+      {
+       "id": "s2",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [
+      "s1"
+     ],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "s2",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      },
+      {
+       "color": "#000000",
+       "id": "s3",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "title": "",
+     "updated": 10
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "day strokes union",
+  "kind": "days",
+  "a": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "",
+     "strokes": [
+      {
+       "id": "a",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "",
+     "strokes": [
+      {
+       "id": "b",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "a"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [
+      "a"
+     ],
+     "id": "d1",
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "b",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "updated": 10
+    }
+   ],
+   "notes": [],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "day strokes union (swapped)",
+  "kind": "days",
+  "a": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "",
+     "strokes": [
+      {
+       "id": "b",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "a"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [],
+   "tasks": [],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "",
+     "strokes": [
+      {
+       "id": "a",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [
+      "a"
+     ],
+     "id": "d1",
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "b",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "updated": 10
+    }
+   ],
+   "notes": [],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "delete vs concurrent edit -> edit wins",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": true,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       30,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 40,
+     "deleted": false,
+     "_m": {
+      "title": [
+       40,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       40,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       40,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 40
+    }
+   ]
+  }
+ },
+ {
+  "name": "delete vs concurrent edit -> edit wins (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 40,
+     "deleted": false,
+     "_m": {
+      "title": [
+       40,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": true,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       30,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       40,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       40,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 40
+    }
+   ]
+  }
+ },
+ {
+  "name": "delete after edit -> stays deleted",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": true,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       30,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       30,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": true,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 30
+    }
+   ]
+  }
+ },
+ {
+  "name": "delete after edit -> stays deleted (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": true,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       30,
+       "B",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       30,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": true,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 30
+    }
+   ]
+  }
+ },
+ {
+  "name": "edit tie with delete ts -> stays deleted",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": true,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       30,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "edited",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       30,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       30,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       30,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": true,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "edited",
+     "updated": 30
+    }
+   ]
+  }
+ },
+ {
+  "name": "legacy tasks without _m",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "new",
+     "done": true,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "",
+       ""
+      ],
+      "done": [
+       20,
+       "",
+       ""
+      ],
+      "due": [
+       20,
+       "",
+       ""
+      ],
+      "title": [
+       20,
+       "",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": true,
+     "due": null,
+     "id": "t1",
+     "title": "new",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "legacy tasks without _m (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "new",
+     "done": true,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "",
+       ""
+      ],
+      "done": [
+       20,
+       "",
+       ""
+      ],
+      "due": [
+       20,
+       "",
+       ""
+      ],
+      "title": [
+       20,
+       "",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": true,
+     "due": null,
+     "id": "t1",
+     "title": "new",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "legacy note text differs -> conflict copy",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "left",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "right",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "",
+       ""
+      ],
+      "pinned": [
+       10,
+       "",
+       ""
+      ],
+      "text": [
+       10,
+       "",
+       ""
+      ],
+      "title": [
+       10,
+       "",
+       ""
+      ]
+     },
+     "created": 10,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-16de7afa4ff653091d7317f1",
+     "pinned": false,
+     "strokes": [],
+     "text": "left",
+     "title": "T (conflict copy)",
+     "updated": 10
+    },
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "",
+       ""
+      ],
+      "pinned": [
+       20,
+       "",
+       ""
+      ],
+      "text": [
+       20,
+       "",
+       ""
+      ],
+      "title": [
+       20,
+       "",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "right",
+     "title": "T",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "legacy note text differs -> conflict copy (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "right",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "left",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "",
+       ""
+      ],
+      "pinned": [
+       10,
+       "",
+       ""
+      ],
+      "text": [
+       10,
+       "",
+       ""
+      ],
+      "title": [
+       10,
+       "",
+       ""
+      ]
+     },
+     "created": 10,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-16de7afa4ff653091d7317f1",
+     "pinned": false,
+     "strokes": [],
+     "text": "left",
+     "title": "T (conflict copy)",
+     "updated": 10
+    },
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "",
+       ""
+      ],
+      "pinned": [
+       20,
+       "",
+       ""
+      ],
+      "text": [
+       20,
+       "",
+       ""
+      ],
+      "title": [
+       20,
+       "",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "right",
+     "title": "T",
+     "updated": 20
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "legacy vs v2 record",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "v2",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 25,
+     "deleted": false,
+     "_m": {
+      "title": [
+       25,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       25,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "v2",
+     "updated": 25
+    }
+   ]
+  }
+ },
+ {
+  "name": "legacy vs v2 record (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "v2",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 25,
+     "deleted": false,
+     "_m": {
+      "title": [
+       25,
+       "B",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "old",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       25,
+       "B",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "v2",
+     "updated": 25
+    }
+   ]
+  }
+ },
+ {
+  "name": "unknown extra field kept, winner by updated",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "color": "red",
+     "only_a": 1
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       20,
+       "A",
+       ""
+      ],
+      "due": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "color": "blue"
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       20,
+       "A",
+       ""
+      ],
+      "due": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "color": "blue",
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "only_a": 1,
+     "title": "t",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "unknown extra field kept, winner by updated (swapped)",
+  "kind": "tasks",
+  "a": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       20,
+       "A",
+       ""
+      ],
+      "due": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "color": "blue"
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "color": "red",
+     "only_a": 1
+    }
+   ],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "done": [
+       20,
+       "A",
+       ""
+      ],
+      "due": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "color": "blue",
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "only_a": 1,
+     "title": "t",
+     "updated": 20
+    }
+   ]
+  }
+ },
+ {
+  "name": "conflict copy already present on one side",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    },
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 20,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from B",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "from A",
+     "title": "T (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "from B",
+     "title": "T",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "conflict copy already present on one side (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from B",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 30,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "T",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 20,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       "1405df66cbe219b0"
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    },
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 20,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "from A",
+     "title": "T (conflict copy)",
+     "updated": 20
+    },
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       30,
+       "B",
+       "1405df66cbe219b0"
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [],
+     "text": "from B",
+     "title": "T",
+     "updated": 30
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "copy edited on one side, joined like any record",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "edited copy",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 99,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       99,
+       "A",
+       "2741e949d8c8f6d0"
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 20,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       99,
+       "A",
+       "2741e949d8c8f6d0"
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "edited copy",
+     "title": "T (conflict copy)",
+     "updated": 99
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "copy edited on one side, joined like any record (swapped)",
+  "kind": "notes",
+  "a": {
+   "notes": [
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "from A",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 20,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "cc-b8880aa879f0126df035d39d",
+     "title": "T (conflict copy)",
+     "text": "edited copy",
+     "pinned": false,
+     "strokes": [],
+     "erased": [],
+     "deleted": false,
+     "created": 20,
+     "updated": 99,
+     "_m": {
+      "title": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       99,
+       "A",
+       "2741e949d8c8f6d0"
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "deleted": [
+       20,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [],
+   "reminders": [],
+   "days": []
+  },
+  "expected": {
+   "days": [],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       20,
+       "A",
+       ""
+      ],
+      "pinned": [
+       20,
+       "A",
+       ""
+      ],
+      "text": [
+       99,
+       "A",
+       "2741e949d8c8f6d0"
+      ],
+      "title": [
+       20,
+       "A",
+       ""
+      ]
+     },
+     "created": 20,
+     "deleted": false,
+     "erased": [],
+     "id": "cc-b8880aa879f0126df035d39d",
+     "pinned": false,
+     "strokes": [],
+     "text": "edited copy",
+     "title": "T (conflict copy)",
+     "updated": 99
+    }
+   ],
+   "reminders": [],
+   "tasks": []
+  }
+ },
+ {
+  "name": "idempotence: join with itself",
+  "kind": "mixed",
+  "a": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "s0"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "x",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "notes": [
+    {
+     "id": "n1",
+     "title": "",
+     "text": "",
+     "pinned": false,
+     "strokes": [
+      {
+       "id": "s1",
+       "tool": "pen",
+       "color": "#000000",
+       "width": 3,
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ]
+      }
+     ],
+     "erased": [
+      "s0"
+     ],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "tasks": [
+    {
+     "id": "t1",
+     "title": "t",
+     "done": false,
+     "due": null,
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "title": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ],
+   "reminders": [],
+   "days": [
+    {
+     "id": "d1",
+     "date": "2026-11-14",
+     "text": "x",
+     "strokes": [],
+     "erased": [],
+     "created": 1,
+     "updated": 10,
+     "deleted": false,
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ]
+     }
+    }
+   ]
+  },
+  "expected": {
+   "days": [
+    {
+     "_m": {
+      "date": [
+       10,
+       "A",
+       ""
+      ],
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "date": "2026-11-14",
+     "deleted": false,
+     "erased": [],
+     "id": "d1",
+     "strokes": [],
+     "text": "x",
+     "updated": 10
+    }
+   ],
+   "notes": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "pinned": [
+       10,
+       "A",
+       ""
+      ],
+      "text": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "erased": [
+      "s0"
+     ],
+     "id": "n1",
+     "pinned": false,
+     "strokes": [
+      {
+       "color": "#000000",
+       "id": "s1",
+       "pts": [
+        [
+         1,
+         2,
+         1
+        ],
+        [
+         3,
+         4,
+         1
+        ]
+       ],
+       "tool": "pen",
+       "width": 3
+      }
+     ],
+     "text": "",
+     "title": "",
+     "updated": 10
+    }
+   ],
+   "reminders": [],
+   "tasks": [
+    {
+     "_m": {
+      "deleted": [
+       10,
+       "A",
+       ""
+      ],
+      "done": [
+       10,
+       "A",
+       ""
+      ],
+      "due": [
+       10,
+       "A",
+       ""
+      ],
+      "title": [
+       10,
+       "A",
+       ""
+      ]
+     },
+     "created": 1,
+     "deleted": false,
+     "done": false,
+     "due": null,
+     "id": "t1",
+     "title": "t",
+     "updated": 10
+    }
+   ]
+  }
+ }
+]

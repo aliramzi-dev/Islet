@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_bg" android:padding="16dp" android:gravity="center">
+    <TextView android:id="@+id/s_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/next_reminder"
+        android:textColor="#FFFF9F0A" android:textSize="12sp" android:fontFamily="sans-serif-medium" android:singleLine="true"/>
+    <TextView android:id="@+id/s_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preview_time"
+        android:textColor="#FFFFFFFF" android:textSize="28sp" android:fontFamily="sans-serif-black"/>
+    <Chronometer android:id="@+id/t_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FF0A84FF" android:textSize="28sp" android:fontFamily="sans-serif-black" android:visibility="gone"/>
+    <!-- start / pause the timer without opening the app -->
+    <ImageView android:id="@+id/t_play" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginTop="4dp" android:padding="8dp"
+        android:src="@drawable/ic_play" android:tint="#FF0A84FF" android:background="@drawable/w_btn" android:contentDescription="@string/timer"/>
+</LinearLayout>

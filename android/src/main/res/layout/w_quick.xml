@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:background="@drawable/widget_bg" android:padding="16dp" android:gravity="center_vertical" android:paddingLeft="8dp" android:paddingRight="8dp">
+    <LinearLayout android:id="@+id/q_note" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:background="@drawable/w_row" android:paddingTop="4dp" android:paddingBottom="4dp">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_pen"
+            android:tint="#FFFFD60A" android:background="@drawable/w_btn" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/new_note" android:textColor="#FF8E8E93" android:textSize="11sp" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/q_cal" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:background="@drawable/w_row" android:paddingTop="4dp" android:paddingBottom="4dp">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_calendar"
+            android:tint="#FFFF453A" android:background="@drawable/w_btn" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/calendar" android:textColor="#FF8E8E93" android:textSize="11sp" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/q_task" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:background="@drawable/w_row" android:paddingTop="4dp" android:paddingBottom="4dp">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_tasks"
+            android:tint="#FF30D158" android:background="@drawable/w_btn" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/new_task" android:textColor="#FF8E8E93" android:textSize="11sp" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/q_capture" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:background="@drawable/w_row" android:paddingTop="4dp" android:paddingBottom="4dp">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_bolt"
+            android:tint="#FFBF5AF2" android:background="@drawable/w_btn" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/capture_short" android:textColor="#FF8E8E93" android:textSize="11sp" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/q_search" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:background="@drawable/w_row" android:paddingTop="4dp" android:paddingBottom="4dp">
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_search"
+            android:tint="#FFFFFFFF" android:background="@drawable/w_btn" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/search" android:textColor="#FF8E8E93" android:textSize="11sp" android:singleLine="true"/>
+    </LinearLayout>
+
+</LinearLayout>

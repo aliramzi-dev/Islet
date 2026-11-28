@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp" android:minHeight="110dp"
+    android:minResizeWidth="110dp" android:minResizeHeight="80dp"
+    android:maxResizeWidth="800dp" android:maxResizeHeight="1000dp"
+    android:targetCellWidth="3" android:targetCellHeight="4"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/w_islet" android:previewLayout="@layout/w_quick"
+    android:previewImage="@drawable/widget_preview_fallback"
+    android:description="@string/w_islet_desc"/>

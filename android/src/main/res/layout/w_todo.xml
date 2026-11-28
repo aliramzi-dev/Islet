@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_bg" android:padding="16dp" >
+    <LinearLayout android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/w_row">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tasks"
+                android:textColor="#FF30D158" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/preview_count" android:textColor="#FFFFFFFF" android:textSize="22sp" android:fontFamily="sans-serif-black"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/add" android:layout_width="40dp" android:layout_height="40dp" android:padding="8dp"
+            android:src="@drawable/ic_add" android:tint="#FF30D158" android:background="@drawable/w_btn" android:contentDescription="@string/new_task"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp">
+        <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:divider="@null" android:dividerHeight="0dp" android:scrollbars="none"/>
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+        android:text="@string/widget_tasks_empty" android:textColor="#FF8E8E93" android:textSize="14sp" android:visibility="gone"/>
+    </FrameLayout>
+</LinearLayout>

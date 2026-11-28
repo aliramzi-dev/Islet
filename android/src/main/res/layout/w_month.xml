@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Month card: header + weekday letters; Widgets.month() adds one w_month_row per week into @id/rows. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_bg" android:padding="16dp">
+    <TextView android:id="@+id/m_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="#FFFF453A" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true"/>
+    <include layout="@layout/w_month_row" android:id="@+id/m_head" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"/>
+    <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout>

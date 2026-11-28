@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_bg" android:padding="16dp" >
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/next_reminder"
+                android:textColor="#FFFF9F0A" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/r_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preview_reminder"
+                android:textColor="#FFFFFFFF" android:textSize="16sp" android:fontFamily="sans-serif-medium" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/r_time" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FF8E8E93" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/r_clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preview_time"
+            android:textColor="#FFFF9F0A" android:textSize="30sp" android:fontFamily="sans-serif-black"/>
+    </LinearLayout>
+    <!-- spacer: RemoteViews refuses plain View, FrameLayout is allowed -->
+    <FrameLayout android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" android:minHeight="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <ImageView android:id="@+id/t_bars" android:layout_width="match_parent" android:layout_height="20dp" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/t_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:text="@string/timer_idle" android:textColor="#FF8E8E93" android:textSize="12sp"/>
+        </LinearLayout>
+        <Chronometer android:id="@+id/t_chrono" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#FF0A84FF" android:textSize="22sp" android:fontFamily="sans-serif-black" android:layout_marginStart="16dp"/>
+    </LinearLayout>
+    <!-- timer / stopwatch controls, handled by Widgets.onReceive (no app launch) -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:id="@+id/t_play" android:layout_width="40dp" android:layout_height="40dp" android:padding="9dp"
+            android:src="@drawable/ic_play" android:tint="#FF0A84FF" android:background="@drawable/w_btn" android:contentDescription="@string/timer"/>
+        <ImageView android:id="@+id/t_reset" android:layout_width="40dp" android:layout_height="40dp" android:padding="10dp" android:layout_marginStart="8dp"
+            android:src="@drawable/ic_reset" android:tint="#FFFFFFFF" android:background="@drawable/w_btn" android:contentDescription="@string/reset"/>
+        <TextView android:id="@+id/t_mode" android:layout_width="wrap_content" android:layout_height="36dp" android:layout_marginStart="8dp"
+            android:gravity="center" android:paddingStart="12dp" android:paddingEnd="12dp" android:background="@drawable/w_chip"
+            android:text="@string/stopwatch" android:textColor="#FFFFFFFF" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true"/>
+        <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+        <LinearLayout android:id="@+id/t_presets" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:id="@+id/t_p1" android:layout_width="wrap_content" android:minWidth="44dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:layout_height="36dp" android:gravity="center" android:background="@drawable/w_chip"
+                android:text="1m" android:textColor="#FF0A84FF" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/t_p5" android:layout_width="wrap_content" android:minWidth="44dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:layout_height="36dp" android:gravity="center" android:background="@drawable/w_chip"
+                android:layout_marginStart="6dp" android:text="5m" android:textColor="#FF0A84FF" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/t_p10" android:layout_width="wrap_content" android:minWidth="44dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:layout_height="36dp" android:gravity="center" android:background="@drawable/w_chip"
+                android:layout_marginStart="6dp" android:text="10m" android:textColor="#FF0A84FF" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/t_p25" android:layout_width="wrap_content" android:minWidth="44dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:layout_height="36dp" android:gravity="center" android:background="@drawable/w_chip"
+                android:layout_marginStart="6dp" android:text="25m" android:textColor="#FF0A84FF" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

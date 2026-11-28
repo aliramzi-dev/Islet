@@ -1,0 +1,35 @@
+Islet - Source-Available License
+
+Copyright (c) 2026 Ali Ramzi. All rights reserved.
+
+This repository and the Islet software (source code, binaries, documentation,
+brand assets) are made available for viewing and for personal, non-commercial
+evaluation only.
+
+You MAY:
+  - read and study the source code;
+  - download and run the released binaries on your own devices to evaluate the
+    software for personal, non-commercial use.
+
+You MAY NOT, without prior written permission from the copyright holder:
+  - copy, redistribute, sublicense, sell, rent or host the software or any
+    part of it, in source or binary form;
+  - use the software or any part of it for any commercial purpose, or in a
+    commercial product or service;
+  - create and distribute derivative works;
+  - use the name "Islet", its logo or its brand assets to identify another
+    product or service.
+
+No license is granted by implication or estoppel. All rights not expressly
+granted are reserved.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Third-party components keep their own licenses: the Vazirmatn font in fonts/
+is licensed under the SIL Open Font License 1.1.
+
+For licensing enquiries, contact the owner via https://github.com/aliramzi-dev.
